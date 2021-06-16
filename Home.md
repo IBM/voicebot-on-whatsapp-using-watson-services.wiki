@@ -1,5 +1,5 @@
 # Short Title
-Build Voicebot on Whatsapp using Watson Services.
+Create a conversational Voicebot on WhatsApp with Watson services
 
 # Long Title
 Build a framework that allows user to interact with a bot over voice using Whatsapp and Watson Services.
